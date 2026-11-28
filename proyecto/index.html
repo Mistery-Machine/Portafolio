@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Fonseca | Full Stack Developer .NET + React y Datos</title>
+<meta name="description" content="Portafolio de Daniel Fonseca: desarrollador full stack con .NET, React y datos. ASP.NET MVC, SQL Server, React y Power BI. Convierto datos en soluciones claras.">
+<meta name="theme-color" content="#F3F2F1">
+<meta property="og:title" content="Daniel Fonseca | Full Stack Developer .NET + React y Datos">
+<meta property="og:description" content="Convierto datos en soluciones claras.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="promo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Daniel Fonseca">
+<link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+<link rel="preload" href="assets/fonts/open-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<div class="glow" aria-hidden="true" id="glow"></div>
+
+<header class="header" id="top">
+  <div class="wrap header__in">
+    <a class="brand" href="#inicio" aria-label="Daniel Fonseca, inicio">
+      <img src="assets/svg/logo.svg" width="76" height="42" alt="">
+      <span>Daniel Fonseca</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#inicio" data-i18n="nav.home">Inicio</a>
+      <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+      <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+      <a href="#trayectoria" data-i18n="nav.path">Trayectoria</a>
+      <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+    </nav>
+    <div class="header__tools">
+      <button class="lang" id="langBtn" type="button" role="switch" aria-checked="false" aria-label="Cambiar idioma a inglés">
+        <span class="lang__opt is-on" data-l="es">ES</span>
+        <span class="lang__opt" data-l="en">EN</span>
+        <span class="lang__knob" aria-hidden="true"></span>
+      </button>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+
+<section class="hero" id="inicio" aria-labelledby="h-hero">
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Full Stack Developer · .NET + React + Datos</p>
+      <h1 id="h-hero">Daniel Fonseca</h1>
+      <p class="lead" data-i18n="hero.lead">Convierto datos en soluciones claras.</p>
+      <div class="term" role="img" aria-label="Consulta SQL que devuelve a Daniel Fonseca como resultado">
+        <div class="term__bar"><i></i><i></i><i></i><span>consulta.sql</span></div>
+        <pre class="term__code" id="typed" aria-hidden="true"></pre>
+        <div class="term__res" id="termRes" aria-hidden="true">
+          <span class="chip" data-i18n="hero.res1">1 fila</span>
+          <strong>Daniel Fonseca</strong>
+          <span data-i18n="hero.res2">SQL Server · .NET · React · Power BI</span>
+        </div>
+      </div>
+      <div class="cta">
+        <a class="btn btn--primary" href="#proyectos" data-i18n="hero.cta1">Ver proyectos</a>
+        <a class="btn btn--ghost" href="cv/Daniel_Fonseca_CV_ES.pdf" download id="cvHero" data-i18n="cv">Descargar CV</a>
+      </div>
+    </div>
+    <div class="hero__art">
+      <div class="card art">
+        <div class="art__anim" id="lottieBox" role="img" aria-label="Un dato viaja de la base de datos al panel"></div>
+        <ul class="art__labels" aria-hidden="true"><li>SQL Server</li><li>.NET API</li><li>React</li><li>Power BI</li></ul>
+      </div>
+      <ul class="floaters" aria-hidden="true"><li>SQL</li><li>C#</li><li>React</li><li>DAX</li></ul>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#sobre-mi" aria-label="Bajar"><span></span></a>
+</section>
+
+<section class="sec" id="sobre-mi" aria-labelledby="h-about">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <span class="tag">01</span>
+      <h2 id="h-about" data-i18n="about.title">Sobre mí</h2>
+    </header>
+    <div class="about__grid">
+      <div class="reveal">
+        <figure class="about__photo">
+          <img src="assets/img/foto.jpg" width="560" height="560" alt="Daniel Fonseca, desarrollador full stack" data-i18n-alt="about.alt" loading="lazy">
+          <figcaption><b>Daniel Fonseca</b><span data-i18n="about.role">Full Stack Developer · .NET + React + Datos</span></figcaption>
+        </figure>
+        <p data-i18n="about.p1">Soy desarrollador full stack con enfoque en .NET, React y datos. En Go To Campus / Fidelitas construyo reportes y software con ASP.NET MVC, DevExpress Reports, SQL Server y React para que la información de una universidad llegue clara a quien la necesita.</p>
+        <p data-i18n="about.p2">Antes pasé por MOVATE, donde crecí desde soporte técnico hasta análisis de datos y dirigí equipos de hasta 20 personas. Me formo en Desarrollo de Software en CENFOTEC. Hablo español e inglés con fluidez profesional.</p>
+        <div class="kpis">
+          <div class="kpi card"><b data-count="4" data-suffix="+">0</b><span data-i18n="kpi1">años con SQL, Power BI y Python</span></div>
+          <div class="kpi card"><b data-count="300" data-suffix="+">0</b><span data-i18n="kpi2">reportes legados migrados a ASP.NET MVC</span></div>
+          <div class="kpi card"><b data-count="10" data-suffix="+">0</b><span data-i18n="kpi3">proyectos usan mi librería de componentes</span></div>
+          <div class="kpi card"><b data-count="35" data-suffix="%">0</b><span data-i18n="kpi4">menos tiempo de procesamiento en MOVATE</span></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="stack card">
+          <h3 class="stack__t" data-i18n="stack.title">Mi stack, capa por capa</h3>
+          <p class="stack__hint" data-i18n="stack.hint">Toca una capa para ver qué uso y dónde.</p>
+          <div class="layers" role="tablist" aria-label="Capas del stack">
+            <button class="layer is-on" role="tab" id="ly-react" aria-selected="true" aria-controls="stackPanel" data-layer="react">
+              <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect x="3" y="5" width="26" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M3 11h26" stroke="currentColor" stroke-width="2.4"/><circle cx="7" cy="8" r="1" fill="currentColor"/><path d="M12 28h8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <span><b data-i18n="ly.react">Frontend</b><small>React 18 · JavaScript</small></span>
+            </button>
+            <i class="link-v" aria-hidden="true"></i>
+            <button class="layer" role="tab" id="ly-net" aria-selected="false" tabindex="-1" aria-controls="stackPanel" data-layer="net">
+              <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 3v5M16 24v5M3 16h5M24 16h5M7 7l3.500 3.500M21.500 21.500L25 25M25 7l-3.500 3.500M10.500 21.500L7 25" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <span><b data-i18n="ly.net">Backend</b><small>.NET · ASP.NET MVC</small></span>
+            </button>
+            <i class="link-v" aria-hidden="true"></i>
+            <button class="layer" role="tab" id="ly-datos" aria-selected="false" tabindex="-1" aria-controls="stackPanel" data-layer="datos">
+              <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><ellipse cx="16" cy="8" rx="10" ry="4" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M6 8v16c0 2.200 4.500 4 10 4s10-1.800 10-4V8M6 16c0 2.200 4.500 4 10 4s10-1.800 10-4" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>
+              <span><b data-i18n="ly.datos">Datos</b><small>SQL Server · Power BI</small></span>
+            </button>
+          </div>
+          <div class="detail" id="stackPanel" role="tabpanel" aria-live="polite">
+            <ul class="chips" id="stackChips"></ul>
+            <p class="detail__t" data-i18n="stack.used">Lo he usado en</p>
+            <div class="plist" id="stackProjects"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="proyectos" aria-labelledby="h-proj">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <span class="tag">02</span>
+      <h2 id="h-proj" data-i18n="proj.title">Proyectos</h2>
+    </header>
+    <div class="filters reveal" role="group" aria-label="Filtrar proyectos por capa">
+      <button class="is-on" data-f="all" data-i18n="f.all">Todos</button>
+      <button data-f="datos" data-i18n="f.data">Datos</button>
+      <button data-f="net" data-i18n="f.net">.NET</button>
+      <button data-f="react" data-i18n="f.react">React</button>
+    </div>
+    <div class="gallery" id="gallery">
+      <article class="card proj reveal" data-cat="datos net" data-id="reportes">
+        <div class="proj__shot" aria-hidden="true"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#F3F2F1"/><rect x="24" y="16" width="152" height="14" rx="3" fill="#01B8AA"/><g fill="#E1DFDD"><rect x="24" y="36" width="152" height="12" rx="3"/><rect x="24" y="54" width="152" height="12" rx="3"/><rect x="24" y="72" width="152" height="12" rx="3"/></g><rect x="24" y="90" width="70" height="8" rx="3" fill="#F2C811"/></svg></div>
+        <div class="badges"><span data-i18n="f.data">Datos</span><span>.NET</span></div>
+        <h3 data-i18n="p.rep.t">Reportes académicos</h3>
+        <p data-i18n="p.rep.s">Migración de reportes del sistema académico a una plataforma nueva, idénticos al original.</p>
+        <ul class="tags"><li>ASP.NET MVC</li><li>DevExpress</li><li>SQL Server</li></ul>
+        <button class="more" type="button" data-open="reportes" data-i18n="more">Ver caso</button>
+      </article>
+      <article class="card proj reveal" data-cat="net react" data-id="libreria">
+        <div class="proj__shot" aria-hidden="true"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#F3F2F1"/><rect x="18" y="14" width="164" height="82" rx="8" fill="#fff" stroke="#E1DFDD" stroke-width="2"/><rect x="28" y="24" width="90" height="10" rx="5" fill="#E1DFDD"/><rect x="28" y="44" width="40" height="40" rx="6" fill="#01B8AA"/><rect x="74" y="44" width="40" height="40" rx="6" fill="#F2C811"/><rect x="120" y="44" width="52" height="40" rx="6" fill="#E1DFDD"/></svg></div>
+        <div class="badges"><span>.NET</span><span>React</span></div>
+        <h3 data-i18n="p.libr.t">Librería de reportes</h3>
+        <p data-i18n="p.libr.s">Librería React con visor de reportes, conectada a un API en .NET con permisos por usuario.</p>
+        <ul class="tags"><li>React</li><li>.NET API</li><li>Vite</li><li>Tailwind</li></ul>
+        <button class="more" type="button" data-open="libreria" data-i18n="more">Ver caso</button>
+      </article>
+      <article class="card proj reveal" data-cat="datos" data-id="stockiq">
+        <div class="proj__shot" aria-hidden="true"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#F3F2F1"/><path d="M20 90L60 62L95 74L140 36L180 20" fill="none" stroke="#F2C811" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g fill="#01B8AA"><rect x="28" y="70" width="16" height="22" rx="3"/><rect x="68" y="58" width="16" height="34" rx="3"/><rect x="108" y="48" width="16" height="44" rx="3"/><rect x="148" y="34" width="16" height="58" rx="3"/></g></svg></div>
+        <div class="badges"><span data-i18n="f.data">Datos</span></div>
+        <h3>StockIQ</h3>
+        <p data-i18n="p.stock.s">Plataforma de análisis de inversiones sobre una base de datos relacional.</p>
+        <ul class="tags"><li>SQL Server</li><li>T-SQL</li><li>Modelado</li></ul>
+        <button class="more" type="button" data-open="stockiq" data-i18n="more">Ver caso</button>
+      </article>
+      <article class="card proj reveal" data-cat="react" data-id="pawstore">
+        <div class="proj__shot" aria-hidden="true"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#F3F2F1"/><circle cx="70" cy="48" r="20" fill="#01B8AA"/><circle cx="48" cy="26" r="7" fill="#F2C811"/><circle cx="92" cy="26" r="7" fill="#F2C811"/><circle cx="34" cy="46" r="6" fill="#F2C811"/><circle cx="106" cy="46" r="6" fill="#F2C811"/><rect x="128" y="24" width="52" height="8" rx="4" fill="#C8C6C4"/><rect x="128" y="42" width="40" height="8" rx="4" fill="#C8C6C4"/><rect x="20" y="82" width="160" height="10" rx="5" fill="#E1DFDD"/></svg></div>
+        <div class="badges"><span>React</span></div>
+        <h3>PawStore</h3>
+        <p data-i18n="p.paw.s">Catálogo de productos para mascotas hecho con React y Vite.</p>
+        <ul class="tags"><li>React</li><li>Vite</li><li>JSON</li></ul>
+        <button class="more" type="button" data-open="pawstore" data-i18n="more">Ver caso</button>
+      </article>
+    </div>
+
+    <div class="card demo reveal" id="demo">
+      <div class="demo__head">
+        <h3 data-i18n="demo.t">Demo: un reporte en vivo</h3>
+        <span class="chip" data-i18n="demo.note">Datos de muestra</span>
+      </div>
+      <p class="demo__p" data-i18n="demo.p">Elige un periodo y cómo ordenar. El reporte se recalcula en tu navegador, con JavaScript puro.</p>
+      <div class="demo__ctrl">
+        <div class="seg" role="group" aria-label="Periodo" id="demoPeriod">
+          <button class="is-on" data-p="all" data-i18n="demo.all">Año</button>
+          <button data-p="0">T1</button><button data-p="1">T2</button><button data-p="2">T3</button><button data-p="3">T4</button>
+        </div>
+        <div class="seg" role="group" aria-label="Orden" id="demoSort">
+          <button class="is-on" data-s="v" data-i18n="demo.byv">Por valor</button>
+          <button data-s="a" data-i18n="demo.bya">A–Z</button>
+        </div>
+      </div>
+      <div class="demo__kpis">
+        <div><small data-i18n="demo.total">Total atendido</small><b id="dTotal">0</b></div>
+        <div><small data-i18n="demo.top">Mayor volumen</small><b id="dTop">-</b></div>
+        <div><small data-i18n="demo.avg">Promedio por área</small><b id="dAvg">0</b></div>
+      </div>
+      <ul class="bars" id="dBars" aria-live="polite"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="trayectoria" aria-labelledby="h-path">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <span class="tag">03</span>
+      <h2 id="h-path" data-i18n="path.title">Trayectoria</h2>
+    </header>
+    <ol class="timeline">
+      <li class="reveal card">
+        <h3>Go To Campus / Fidelitas</h3>
+        <p class="when" data-i18n="path.w1"></p>
+        <p class="role" data-i18n="path.r1">Junior IT Developer · Report Developer</p>
+        <p data-i18n="path.d1">Desarrollo con ASP.NET MVC y un API en .NET, reportes con DevExpress sobre SQL Server y frontend con React 18. Publiqué una librería de reportes en React que ya está integrada en la aplicación principal.</p>
+      </li>
+      <li class="reveal card">
+        <h3>Freelance</h3>
+        <p class="when" data-i18n="path.w4"></p>
+        <p class="role" data-i18n="path.r4">Analista de datos y desarrollador</p>
+        <p data-i18n="path.d4"></p>
+      </li>
+      <li class="reveal card">
+        <h3>MOVATE</h3>
+        <p class="when" data-i18n="path.w2"></p>
+        <p class="role" data-i18n="path.r2">De soporte técnico a análisis de datos</p>
+        <p data-i18n="path.d2">Reduje 35% el tiempo de generación de reportes con SQL, Power BI y Python, y lideré grupos de hasta 20 personas trabajando en inglés.</p>
+      </li>
+      <li class="reveal card">
+        <h3>CENFOTEC</h3>
+        <p class="when" data-i18n="path.w3"></p>
+        <p class="role" data-i18n="path.r3">Formación en Desarrollo de Software</p>
+        <p data-i18n="path.d3">Estructuras de datos, componentes con MVC, bases de datos y desarrollo web. Mi meta próxima es la certificación AZ-900.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="contacto" aria-labelledby="h-contact">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <span class="tag">04</span>
+      <h2 id="h-contact" data-i18n="contact.title">Contacto</h2>
+    </header>
+    <div class="contact__grid">
+      <form class="card form reveal" id="form" novalidate>
+        <label for="f-name" data-i18n="form.name">Nombre</label>
+        <input id="f-name" name="from_name" type="text" autocomplete="name" required minlength="2" maxlength="80">
+        <small class="err" id="e-name" role="alert"></small>
+        <label for="f-mail" data-i18n="form.mail">Correo</label>
+        <input id="f-mail" name="reply_to" type="email" autocomplete="email" required maxlength="120">
+        <small class="err" id="e-mail" role="alert"></small>
+        <label for="f-msg" data-i18n="form.msg">Mensaje</label>
+        <textarea id="f-msg" name="message" rows="5" required minlength="10" maxlength="1000"></textarea>
+        <small class="err" id="e-msg" role="alert"></small>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn--primary" type="submit" id="send" data-i18n="form.send">Enviar mensaje</button>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+      <div class="side reveal">
+        <a class="card link" href="https://wa.me/50672379589" target="_blank" rel="noopener"><b>WhatsApp</b><span>+506 7237 9589</span></a>
+        <a class="card link" href="mailto:josedaniel010146@gmail.com"><b data-i18n="mail">Correo</b><span>josedaniel010146@gmail.com</span></a>
+        <a class="card link" href="https://www.linkedin.com/in/daniel-fonseca-salas0102" target="_blank" rel="noopener"><b>LinkedIn</b><span>daniel-fonseca-salas0102</span></a>
+        <a class="card link" href="https://github.com/Mistery-Machine" target="_blank" rel="noopener"><b>GitHub</b><span>Mistery-Machine</span></a>
+        <a class="btn btn--primary" href="cv/Daniel_Fonseca_CV_ES.pdf" download id="cvContact" data-i18n="cv">Descargar CV</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <span>© 2026 Daniel Fonseca · <em data-i18n="slogan">Convierto datos en soluciones claras</em></span>
+    <span data-i18n="foot">Hecho desde cero con HTML, CSS y JavaScript</span>
+  </div>
+</footer>
+
+<a class="wa" id="waFloat" href="https://wa.me/50672379589" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 4a12 12 0 0 0-10.300 18L4 28l6.200-1.600A12 12 0 1 0 16 4z" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linejoin="round"/><path d="M12 11c.5 3.500 3.500 6.500 8 8l1.500-2-3-1.500-1 1c-1.500-.6-2.800-1.900-3.400-3.400l1-1L14 10z" fill="currentColor"/></svg>
+</a>
+<button class="totop" id="toTop" type="button" aria-label="Volver arriba" hidden>
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<dialog class="modal" id="modal" aria-labelledby="m-title">
+  <div class="modal__body">
+    <button class="modal__x" type="button" id="mClose" aria-label="Cerrar">×</button>
+    <h3 id="m-title"></h3>
+    <h4 data-i18n="m.problem">Problema</h4>
+    <p id="m-problem"></p>
+    <h4 data-i18n="m.role">Mi rol</h4>
+    <p id="m-role"></p>
+    <h4 data-i18n="m.result">Resultado</h4>
+    <p id="m-result"></p>
+    <h4 data-i18n="m.tech">Tecnologías</h4>
+    <ul class="tags" id="m-tags"></ul>
+    <a class="btn btn--primary" id="m-link" target="_blank" rel="noopener" data-i18n="m.repo">Ver en GitHub</a>
+  </div>
+</dialog>
+
+<script src="js/lottie.min.js" defer></script>
+<script src="js/emailjs.min.js" defer></script>
+<script src="js/config.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

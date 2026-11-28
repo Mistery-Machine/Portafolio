@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 36 304 168">
+  <defs>
+    <style>
+      .stroke { fill: none; stroke: #0F172A; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
+      .accent { fill: #F59E0B; }
+    </style>
+  </defs>
+
+  <g class="stroke" transform="translate(36,0)">
+    <path d="M 36,50 L 0,120 L 36,190" />
+  </g>
+
+  <path class="stroke" d="M 90,50 L 90,190 L 112,190 Q 152,190 152,120 Q 152,50 112,50 L 90,50 Z" />
+  <rect class="accent" x="158" y="140" width="14" height="26" rx="3" />
+  <rect class="accent" x="176" y="112" width="14" height="54" rx="3" />
+  <path class="stroke" d="M 198,190 L 198,50 L 240,50 M 198,112 L 232,112" />
+  <circle class="accent" cx="240" cy="46" r="8" />
+
+  <g class="stroke" transform="translate(316,0) scale(-1,1)">
+    <path d="M 36,50 L 0,120 L 36,190" />
+  </g>
+</svg>
